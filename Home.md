@@ -1,0 +1,2 @@
+Welcome to the 2024-Season wiki!
+What does the code team think about using this wiki to document our work? I can say wiki's are used extensively at companies and we may find it helpful to include pictures or diagrams along with some small amounts of text to help plan what needs to be coded. 
