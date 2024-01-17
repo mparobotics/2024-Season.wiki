@@ -2,11 +2,11 @@
 
 —testbed robot things
 
-1. Setup test robot (no drivebase, just electronics)
+1. ~~Setup test robot (no drivebase, just electronics)~~
 2. Control a motor - basic percent control, PID position control, PID velocity control — test prototypes for build team
 3. Read measurements from  pigeon IMU
-4. Detect a game piece with some kind of sensor. Learn how to code and wire several different types of sensors so we can have options. We want to know if we have a note in our robot
-5. LEDs - useful for coding skills and debugging, possibly beginning of match alignment
+4. ~~Detect a game piece with some kind of sensor. Learn how to code and wire several different types of sensors so we can have options. We want to know if we have a note in our robot~~
+5. ~~LEDs - useful for coding skills and debugging, possibly beginning of match alignment~~
 6. Display video from camera on computer
 7. Measure relative position from apriltags, locate game pieces with google coral.
 
