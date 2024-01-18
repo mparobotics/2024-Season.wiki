@@ -1,7 +1,8 @@
 —general things to do
 1. Code reviews as people check in code
 1. Design reviews to discuss the code logic, where code should go, if a new class is needed, what new functions should be added, etc
-1. talk to eachother about ideas for the code.
+1. talk to each other about ideas for the code.
+1. determine what sensors we want/need on the robot and discuss with the build team to get them put into CAD. These should not be an afterthought for the robot design
 
 —testbed robot things
 
@@ -13,7 +14,7 @@
 1. Display video from camera on computer
 1. Measure relative position from apriltags, locate game pieces with google coral.
 
-
+* now that we have a rough robot design we should be writing the testbed code to match the design. For example, we should know the arm angles for both intake position and amp shooting position. We should write the basic code to get to these angles then begin improving our speed to get to those positions. We might need to make a simple arm with a weight on it so we can tune the PID. 
 
 
 —just drive base things
