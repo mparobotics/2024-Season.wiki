@@ -27,6 +27,10 @@
 —full robot things
 
 1. Basic driver and helms control *Start as soon as we know what our design will be
+* Intake on/off (from driver/controller)
+* Shooter control (feeder and shooter)
+* Arm control (intake to amp, amp to intake)
+* Design LEDs with drive team ( what color when)
 1. Any pid tuning necessary for mechanisms
 1. Auto align and score in amp
 1. Auto aim at speaker
