@@ -8,12 +8,12 @@
 —testbed robot things
 
 1. ~~Setup test robot (no drivebase, just electronics)~~
-1. Control a motor - ~~basic percent control~~, PID position control, PID velocity control — test prototypes for build team
-1. Read measurements from  pigeon IMU
+1. Control a motor - ~~basic percent control~~, ~~PID position control~~, PID velocity control — test prototypes for build team
+1. ~~Read measurements from  pigeon IMU~~
 1. ~~Detect a game piece with some kind of sensor. Learn how to code and wire several different types of sensors so we can have options. We want to know 1.f we have a note in our robot~~
 1. ~~LEDs - useful for coding skills and debugging, possibly beginning of match alignment~~
-1. Display video from camera on computer
-1. Measure relative position from apriltags, locate game pieces with google coral.
+1. ~~Display video from camera on computer~~
+1. ~~Detect AprilTags~~ Measure relative position from apriltags, locate game pieces with google coral.
 
 * now that we have a rough robot design we should be writing the testbed code to match the design. For example, we should know the arm angles for both intake position and amp shooting position. We should write the basic code to get to these angles then begin improving our speed to get to those positions. We might need to make a simple arm with a weight on it so we can tune the PID. 
 
