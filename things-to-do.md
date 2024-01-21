@@ -32,5 +32,6 @@
 1. Auto aim at speaker
 1. Shoot from multiple locations
 1. Auto align and climb on chain
+1. Simple autos (1-2 note scoring)
 1. Complex autos (3-4 notes?) (Center line notes?) (long distance shots?)(LEDs to assist with pre-match alignment) *FAST and RELIABLE
 1. Fun LED patterns because they look cool (could indicate whether or not we have a note to aid with driver vision)
