@@ -19,10 +19,10 @@
 
 
 —just drive base things
-1. Basic swerve drive code - clean up code from last year
-1. Swerve trajectory following - tune to be as fast and smooth as possible
-1. Auto align to set position using limelight and apriltags, auto aim at game piece
-1.  Autonomous routines - experiment with on-the-spot trajectory generation
+1. ~~Basic swerve drive code - clean up code from last year~~
+1. ~~Swerve trajectory following - tune to be as fast and smooth as possible~~
+1. Auto align to set position using limelight and apriltags, ~~auto aim at game piece~~
+1.  Autonomous routines - ~~experiment with on-the-spot trajectory generation~~
 
 —full robot things
 
