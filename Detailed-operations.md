@@ -45,9 +45,10 @@ While <left trigger> is held
    <Enable Intake>
    <drive over note> //in the intake method, the LED will be set to solid green once the note is successfully "intaked" or "intaken", maybe "intook"
 If <left trigger> is released 
-   if Intake_Has_Note
+   if Intake_Has_Note()
       Set_LED(Green, False)
    else
+      reverse intake motor for <2> seconds // this should clear a note that is partially intooken but has not reached "fully in" yet
       Restore_LED() 
    <enable driver controls>
 
