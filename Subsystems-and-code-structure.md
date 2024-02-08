@@ -1,4 +1,3 @@
-# Subsystems and code structure documentation
 
 The robot has 6 main subsystems which control its various actions. These are:
 
