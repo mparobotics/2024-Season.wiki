@@ -11,7 +11,9 @@ The robot has 6 main subsystems which control its various actions. These are:
 
 Additionally, the `Vision` class contains static methods for getting data from the two limelights, and the `SwerveModule` class contains data about a swerve module and methods to set and get its state. 
 
-## SwerveSubsystem
+Each subsystem has a corresponding static subclass in the `constants` file where its CAN IDs, control constants, distances, etc. are stored.
+
+# Drive Subsystem
 ### Member Variables
 
 * `private SwerveModule[] swerveModules` - an array of all four SwerveModules. #0 is the front left wheel, and we count up counterclockwise
@@ -47,7 +49,7 @@ Additionally, the `Vision` class contains static methods for getting data from t
 
 * `Pose2d getPose()`: returns the robots pose in meters as estimated by the `odometry`
 
-* `ChassisSpeeds getRobotRelativeSpeeds()` : gets the current velocity and angular velocity of the robot in meters/second and radians/second. Returns the data as a `ChassisSpeeds`
+* `ChassisSpeeds getRobotRelativeSpeeds()` : gets the robot's current velocity and angular velocity of the robot in meters/second and radians/second. Returns the data as a `ChassisSpeeds`
 
 
 * `double getYawAsDouble()` : gets the current heading measurement in degrees from the pigeon2. This value is not limited to 0-360, so if you spin around twice, the pigeon would read 720 degrees
@@ -59,6 +61,22 @@ Additionally, the `Vision` class contains static methods for getting data from t
   * if an AprilTag is in view of the limelight, update the `odometry` with the limelight's estimated pose
 
   * supply info about the drivebase and swerve modules to the driverstation
+
+# Arm Subsystem
+### Member Variables
+* the arm is actuated by two Falcon500 motors. They operate in sync, but rotate in opposite directions.
+  * `public final TalonFX motorR` - The leader motor, configured to run a MotionMagic control loop
+  * `public final TalonFX motorL` - the follower motor, configured to copy `motorR`'s motion, but in the opposite direction
+* `private MotionMagicConfig MMconfig` - configures the maximum velocity and acceleration for the motion profile generation
+* `private SoftwareLimitSwitchConfigs limitConfig` - configures the arms minimum and maximum positions
+* `private Slot0Config PIDConfig` - configures PID and Feedforward control loop. The constants themselves are in `Constants.ArmConstants`
+* `private double setpoint` - the goal position of the arm
+
+### Public Methods
+* `void setTarget()`: sets the goal angle of the arm to a number of degrees. 0 is horizontal.
+* `double getArmPosition()`: gets the current angle of the arm in degrees
+* `boolean isAtTarget()`: returns `true` if the arm is at the goal position (plus or minus a small threshold value)
+
 
 
  
