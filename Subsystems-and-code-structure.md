@@ -64,8 +64,8 @@ Each subsystem has a corresponding static subclass in the `Constants` file where
 # Arm Subsystem
 ### Member Variables
 * the arm is actuated by two Falcon500 motors. They operate in sync, but rotate in opposite directions.
-  * `public final TalonFX motorR` - The leader motor, configured to run a MotionMagic control loop
-  * `public final TalonFX motorL` - the follower motor, configured to copy `motorR`'s motion, but in the opposite direction
+  * `private final TalonFX motorR` - The leader motor, configured to run a MotionMagic control loop
+  * `private final TalonFX motorL` - the follower motor, configured to copy `motorR`'s motion, but in the opposite direction
 * `private MotionMagicConfig MMconfig` - configures the maximum velocity and acceleration for the motion profile generation
 * `private SoftwareLimitSwitchConfigs limitConfig` - configures the arms minimum and maximum positions
 * `private Slot0Config PIDConfig` - configures PID and Feedforward control loop. The constants themselves are in `Constants.ArmConstants`
