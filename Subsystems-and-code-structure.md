@@ -11,7 +11,7 @@ The robot has 6 main subsystems which control its various actions. These are:
 
 Additionally, the `Vision` class contains static methods for getting data from the two limelights, and the `SwerveModule` class contains data about a swerve module and methods to set and get its state. 
 
-Each subsystem has a corresponding static subclass in the `constants` file where its CAN IDs, control constants, distances, etc. are stored.
+Each subsystem has a corresponding static subclass in the `Constants` file where its CAN IDs, control constants, distances, etc. are stored.
 
 # Drive Subsystem
 ### Member Variables
