@@ -84,8 +84,13 @@ Each subsystem has a corresponding static subclass in the `Constants` file where
 * `void runIntake(double speed)`: Runs the intake at currently undetermined speed
 * `boolean isNoteInIntake()`: Checks whether or not the note is in the intake
 
-
-
+# Climber Subsystem
+### Member Variable 
+* There are two motors on the climber
+* `private final CANSparkMax motorL`: Left motor for the climber
+* `private final CANSparkMax motorR`: Right motor for the climber
+### Public Methods
+* `Command climb(DoubleSupplier leftSpeed, DoubleSupplier rightSpeed)`: Sets to an undetermined speed
 
 
  
