@@ -76,6 +76,8 @@ Each subsystem has a corresponding static subclass in the `Constants` file where
 * `double getArmPosition()`: gets the current angle of the arm in degrees
 * `boolean isAtTarget()`: returns `true` if the arm is at the goal position (plus or minus a small threshold value)
 
+#Intake Subsystem
+
 
 
  
