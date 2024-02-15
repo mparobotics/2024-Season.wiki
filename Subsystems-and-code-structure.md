@@ -78,10 +78,12 @@ Each subsystem has a corresponding static subclass in the `Constants` file where
 
 #Intake Subsystem
 ### Member Variables
-* 'private final CANSparkMax intakeMotor': The motor that runs the intake
-* 'private final DigitalInput beamSensor': 
+* `private final CANSparkMax intakeMotor`: The motor that runs the intake
+* `private final DigitalInput beamSensor`: idk
 ### Public Methods
-* 'void runIntake()'
+* `void runIntake(double speed)`: Runs the intake at currently undetermined speed
+* `boolean isNoteInIntake()`: Checks whether or not the note is in the intake
+
 
 
 
