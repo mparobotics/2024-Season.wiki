@@ -77,8 +77,12 @@ Each subsystem has a corresponding static subclass in the `Constants` file where
 * `boolean isAtTarget()`: returns `true` if the arm is at the goal position (plus or minus a small threshold value)
 
 #Intake Subsystem
+### Member Variables
+* 'private final CANSparkMax intakeMotor': The motor that runs the intake
+* 'private final DigitalInput beamSensor': 
+### Public Methods
+* 'void runIntake()'
 
-hi
 
 
 
