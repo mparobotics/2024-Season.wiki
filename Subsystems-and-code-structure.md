@@ -79,7 +79,7 @@ Each subsystem has a corresponding static subclass in the `Constants` file where
 # Intake Subsystem
 ### Member Variables
 * `private final CANSparkMax intakeMotor`: The motor that runs the intake
-* `private final DigitalInput beamSensor`: idk
+* `private final DigitalInput beamSensor`: unused
 ### Public Methods
 * `void runIntake(double speed)`: Runs the intake at currently undetermined speed
 * `boolean isNoteInIntake()`: Checks whether or not the note is in the intake
@@ -96,4 +96,20 @@ Each subsystem has a corresponding static subclass in the `Constants` file where
 ### Member Variables
 * ` private AddressableLED leds` : The strip of leds on the robot
 
+# Shooter Subsystem 
+### Member Variables 
+* `private final CANSparkMax beltMotor`: The motor that controls the belt
+* `private final CANSparkMax shooterMotor`: The motor that controls the shooter
+* `private final DigitalInput beamSensor`: unused
+* `private final RelativeEncoder shooterEncoder`: An encoder for the `shooterMotor` position 
+* `private final SparkPIDController shooterSpeedController`: Allows us to use PID to control the `shooterMotor` 
+* `private final SimpleMotorFeedForward shooterFeedforward`: A variable that accounts for the force of gravity
+* `private double setpoint`: Undefined set point
+### Public Methods
+* `boolean isNoteInShooter()`: Checking if the note is in the shooter
+* `double getShooterWheelSpeed()`: Getting the shooter wheel speed through the shooter encoder
+* `boolean isAtShootingSpeed()`: Checking if the shooter is at the shooter speed
+* `void setBeltSpeed(double speed)`: Setting the belt speed to a currently undetermined speed
+* `void setShooterSpeed(double speed)`: Setting the shooter speed to a currently undetermined speed
+* `void setTargetShooterSpeed(double rotationsPerSec)`: Setting the target shooter speed using PID velocity control
  
