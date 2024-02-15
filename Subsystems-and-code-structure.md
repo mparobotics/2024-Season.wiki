@@ -94,7 +94,9 @@ Each subsystem has a corresponding static subclass in the `Constants` file where
 
 # LED Controller
 ### Member Variables
-* ` private AddressableLED leds` : The strip of leds on the robot
+* `private AddressableLED leds`: The strip of leds on the robot
+* `private AddressableLEDBuffer buffer`: 
+* `private LedPattern currentPattern`: This variable controls the pattern displayed by the leds 
 
 # Shooter Subsystem 
 ### Member Variables 
